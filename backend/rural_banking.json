@@ -1,0 +1,271 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Ramesh Sharma",
+      "email": "ramesh@ruralbank.demo",
+      "phone": "9876543210",
+      "passwordHash": "$2a$10$tPdbj855.uEwfwvOCNx6COs1L2kKSSnKMTtw8URoKGWzUAjmKkfsS",
+      "role": "customer",
+      "upiId": "ramesh@ruralbank",
+      "village": "Rampur",
+      "district": "Varanasi",
+      "state": "Uttar Pradesh",
+      "createdAt": "2026-04-19T13:21:10.042Z"
+    },
+    {
+      "id": 2,
+      "fullName": "Sita Devi",
+      "email": "sita@ruralbank.demo",
+      "phone": "9876501234",
+      "passwordHash": "$2a$10$/JGUbDiplPmN9wGIiJ7HSeDtPUk9BBEM0eYnI7bYk64J7fUEpqyYG",
+      "role": "customer",
+      "upiId": "sita@ruralbank",
+      "village": "Bhagwanpur",
+      "district": "Patna",
+      "state": "Bihar",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 3,
+      "fullName": "Mohan Yadav",
+      "email": "mohan@ruralbank.demo",
+      "phone": "9811102233",
+      "passwordHash": "$2a$10$JlBtxo3S5tMhMXYu.JZbFelYhN3gG7wPCJOBQaRQwAQOo6sSFtIVa",
+      "role": "customer",
+      "upiId": "mohan@ruralbank",
+      "village": "Kheda",
+      "district": "Nagpur",
+      "state": "Maharashtra",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 4,
+      "fullName": "Anita Verma",
+      "email": "manager@ruralbank.demo",
+      "phone": "9898989898",
+      "passwordHash": "$2a$10$WWY1jayLaTOTNZDSkuVB1utAc1vZUe/m09lPdjROUmJnTKcou9T4q",
+      "role": "admin",
+      "upiId": "manager@ruralbank",
+      "village": "Regional Office",
+      "district": "Lucknow",
+      "state": "Uttar Pradesh",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 5,
+      "fullName": "sneha neerukonda",
+      "email": "sneha@gmail.com",
+      "phone": "9493688357",
+      "passwordHash": "$2a$10$TvRxctAuQsC4YA3OtNBg1OapdJ6mkl0C5FdTPAwOHHfQlaWx66NV6",
+      "role": "customer",
+      "upiId": "sneha@ruralbank",
+      "village": "gollapudi",
+      "district": "NTR",
+      "state": "Andhra Pradesh",
+      "createdAt": "2026-04-19T13:58:10.048Z"
+    },
+    {
+      "id": 6,
+      "fullName": "SAI TEJASWINI",
+      "email": "saitejaswini_edara@srmap.edu.in",
+      "phone": "09296752090",
+      "passwordHash": "$2a$10$v3poNdTYt3Q.mhSxxOurteC0XFoubss7Vn6TEnbWDIbYQpTkuUMRi",
+      "role": "customer",
+      "upiId": "manager@ruralbank.demo",
+      "village": "gollapudi",
+      "district": "NTR",
+      "state": "Andhra Pradesh",
+      "createdAt": "2026-04-19T14:23:23.623Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "accountNumber": "51048700432979",
+      "accountType": "Savings",
+      "balance": 23300,
+      "status": "Active",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "accountNumber": "51048700432003",
+      "accountType": "Savings",
+      "balance": 19400,
+      "status": "Active",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "accountNumber": "51048700436236",
+      "accountType": "Savings",
+      "balance": 31500,
+      "status": "Active",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "accountNumber": "51048700434872",
+      "accountType": "Manager",
+      "balance": 0,
+      "status": "Active",
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 5,
+      "userId": 5,
+      "accountNumber": "51070900483170",
+      "accountType": "Savings",
+      "balance": 2000,
+      "status": "Active",
+      "createdAt": "2026-04-19T13:58:10.048Z"
+    },
+    {
+      "id": 6,
+      "userId": 6,
+      "accountNumber": "51086036233538",
+      "accountType": "Savings",
+      "balance": 0,
+      "status": "Active",
+      "createdAt": "2026-04-19T14:23:23.623Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "reference": "DEP-1776604870043-929702",
+      "userId": 1,
+      "accountId": 1,
+      "type": "Deposit",
+      "amount": 24500,
+      "direction": "credit",
+      "counterpartyName": "Initial Deposit",
+      "counterpartyUpiId": null,
+      "note": "Seeded opening balance",
+      "status": "Completed",
+      "balanceAfter": 24500,
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 2,
+      "reference": "DEP-1776604870043-352635",
+      "userId": 2,
+      "accountId": 2,
+      "type": "Deposit",
+      "amount": 18200,
+      "direction": "credit",
+      "counterpartyName": "Initial Deposit",
+      "counterpartyUpiId": null,
+      "note": "Seeded opening balance",
+      "status": "Completed",
+      "balanceAfter": 18200,
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 3,
+      "reference": "DEP-1776604870043-347186",
+      "userId": 3,
+      "accountId": 3,
+      "type": "Deposit",
+      "amount": 31500,
+      "direction": "credit",
+      "counterpartyName": "Initial Deposit",
+      "counterpartyUpiId": null,
+      "note": "Seeded opening balance",
+      "status": "Completed",
+      "balanceAfter": 31500,
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 4,
+      "reference": "TRF-1776604870043-119937",
+      "userId": 1,
+      "accountId": 1,
+      "type": "Transfer",
+      "amount": 1200,
+      "direction": "debit",
+      "counterpartyName": "Sita Devi",
+      "counterpartyUpiId": "sita@ruralbank",
+      "note": "Fertilizer payment",
+      "status": "Completed",
+      "balanceAfter": 23300,
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 5,
+      "reference": "TRF-1776604870043-482451",
+      "userId": 2,
+      "accountId": 2,
+      "type": "Transfer",
+      "amount": 1200,
+      "direction": "credit",
+      "counterpartyName": "Ramesh Sharma",
+      "counterpartyUpiId": "ramesh@ruralbank",
+      "note": "Fertilizer payment",
+      "status": "Completed",
+      "balanceAfter": 19400,
+      "createdAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 6,
+      "reference": "DEP-1776607121017-514690",
+      "userId": 5,
+      "accountId": 5,
+      "type": "Deposit",
+      "amount": 2000,
+      "direction": "credit",
+      "counterpartyName": "Self",
+      "counterpartyUpiId": null,
+      "note": "Cash deposit from branch",
+      "status": "Completed",
+      "balanceAfter": 2000,
+      "createdAt": "2026-04-19T13:58:41.017Z"
+    }
+  ],
+  "loanRequests": [
+    {
+      "id": 1,
+      "userId": 3,
+      "requestedAmount": 85000,
+      "purpose": "Tractor maintenance and seeds",
+      "termMonths": 18,
+      "status": "Pending",
+      "remarks": "Awaiting branch review",
+      "requestedAt": "2026-04-19T13:21:10.043Z",
+      "reviewedAt": null
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "requestedAmount": 40000,
+      "purpose": "Dairy expansion",
+      "termMonths": 12,
+      "status": "Approved",
+      "remarks": "Approved based on stable account activity",
+      "requestedAt": "2026-04-19T13:21:10.043Z",
+      "reviewedAt": "2026-04-19T13:21:10.043Z"
+    },
+    {
+      "id": 3,
+      "userId": 5,
+      "requestedAmount": 30000,
+      "purpose": "education",
+      "termMonths": 12,
+      "status": "Pending",
+      "remarks": "",
+      "requestedAt": "2026-04-19T13:59:26.331Z",
+      "reviewedAt": null
+    }
+  ],
+  "counters": {
+    "users": 6,
+    "accounts": 6,
+    "transactions": 6,
+    "loanRequests": 3
+  }
+}
