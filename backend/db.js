@@ -14,7 +14,11 @@ const defaultData = {
   }
 };
 
-const db = JSONFileSyncPreset("rural_banking.json", defaultData);
+const db = JSONFileSyncPreset(
+  process.env.DB_FILE || "rural_banking.json",
+  defaultData
+);
+
 
 const now = () => new Date().toISOString();
 
